@@ -1,0 +1,44 @@
+/* Custom CSS for AI Assistant Desktop App */
+
+/* Hide the user profile/avatar button in the top right */
+[data-testid="user-button"],
+.MuiIconButton-root[aria-label="User menu"],
+button[aria-label="User menu"],
+/* Target the user menu button container */
+header button:has(svg[data-testid="PersonOutlineIcon"]),
+header button:has(.MuiAvatar-root),
+/* Generic selectors for user profile elements */
+.user-button,
+.user-menu-button,
+/* Chainlit specific user button class */
+[class*="userButton"],
+[class*="UserButton"],
+/* Avatar in header */
+header .MuiAvatar-root,
+header [class*="avatar"] {
+    display: none !important;
+    visibility: hidden !important;
+}
+
+/* Hide the entire user menu container if it exists */
+[class*="userMenu"],
+[class*="UserMenu"] {
+    display: none !important;
+}
+
+/* Alternative: hide by position - rightmost button in header */
+header > div:last-child > button:last-child {
+    display: none !important;
+}
+
+#user-nav-button {
+  display: none !important;
+}
+
+.positive-feedback-off {
+	display: none !important;
+}
+
+.negative-feedback-off {
+	display: none !important;
+}

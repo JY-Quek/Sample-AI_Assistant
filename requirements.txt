@@ -1,0 +1,36 @@
+# AI Desktop Application Requirements
+# Python 3.12+
+
+# GUI Framework
+PySide6
+
+# Chainlit Backend
+chainlit
+
+# LLM Integration
+ollama
+httpx
+
+# PDF Generation
+reportlab
+PyPDF2
+
+# Content Extraction
+pdfplumber
+python-docx
+openpyxl
+python-pptx
+
+# Database
+aiosqlite
+
+# Utilities
+pyperclip
+aiofiles
+python-dotenv
+
+# Async Support
+asyncio-atexit
+
+# Build Tools (development only)
+pyinstaller
